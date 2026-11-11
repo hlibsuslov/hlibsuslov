@@ -6,7 +6,7 @@
 
 Moss, Norway · [Portfolio](https://hlixli.com) · [LinkedIn](https://www.linkedin.com/in/hlib-makszimovics-szuszlov-842383283/) · [Email](mailto:hlibmaksz@gmail.com)
 
-I'm an IT student who independently builds and maintains **SamfunnPrep** and **PENGER**, covering frontend, backend, database design, integrations, testing and deployment.
+I'm an IT student who independently builds and maintains **SamfunnPrep**, **PENGER** and **Ukelogg**, covering frontend, backend, database design, integrations, testing and deployment.
 
 Open to **junior web development and integration roles in Norway**. English is my primary working language.
 
@@ -40,6 +40,22 @@ A commerce and education platform for a physical crypto wallet backup product.
 
 **Backend & data:** Node.js · Express · SQLite (WAL) · PostgreSQL · SQL · REST APIs
 
+<h1><a href="https://ukelogg.no"><img src="./assets/ukelogg-logo.svg" alt="Ukelogg" width="48" height="48" align="absmiddle"></a> &nbsp;·&nbsp; <a href="https://ukelogg.no">ukelogg.no</a></h1>
+
+**Full-stack developer**
+
+A work placement logbook for vocational students and apprentices in Norway.
+
+- Customisable weekly logs, daily apprentice entries, competency goals and attachments; teacher class management and support for Bokmål and Nynorsk.
+- Local autosave and offline editing with sync on reconnection; revocable read-only links, PDF/Word/CSV exports and OneNote sharing.
+- Feide/OpenID Connect integration with PKCE, role-based access and opt-in AI summaries; automated unit and integration tests run before Docker releases.
+
+**Frontend:** JavaScript · HTML/CSS · PWA · Service Workers
+
+**Backend & data:** Node.js (no runtime npm dependencies) · SQLite (WAL) · REST APIs · Gotenberg · Docker
+
+[Product overview](https://hei.ukelogg.no)
+
 ## Skills & tools
 
 <p>
@@ -64,7 +80,7 @@ I run a **Raspberry Pi 5 and hosted-server lab** with monitoring, encrypted back
 <details>
 <summary><strong>Experiments &amp; open source</strong></summary>
 
-My public repositories are a space to explore ideas, learn and build things for fun. They complement the two products above.
+My public repositories are a space to explore ideas, learn and build things for fun. They complement the products above.
 
 - [**Telegram Bot UI**](https://github.com/hlibsuslov/telegram-bot-ui) — a portable agent skill with Python validators for Telegram bot interfaces.
 - [**Atlas Travel Editor**](https://github.com/hlibsuslov/atlas-travel-editor) — a local-first travel map and diary with an optional self-hosted server.
