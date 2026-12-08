@@ -2,13 +2,14 @@
 
 **Junior full-stack developer** · Moss, Norway · [Portfolio](https://hlixli.com) · [LinkedIn](https://www.linkedin.com/in/hlib-makszimovics-szuszlov-842383283/) · [Email](mailto:hlibmaksz@gmail.com)
 
-IT student (Vg2, Kirkeparken vgs) building and running three production products end to end. Open to **junior web and integration roles in Norway**.
+IT student (Vg2, Kirkeparken vgs) building and running four production products end to end. Open to **junior web and integration roles in Norway**.
 
 | | Product | Role · Stack |
 | :---: | --- | --- |
 | <a href="https://samfunnprep.no/en"><img src="./assets/samfunnprep-logo.svg" alt="SamfunnPrep" width="32"></a> | **[SamfunnPrep](https://samfunnprep.no/en)**<br>Prep platform for Norway's civics test: 4 languages incl. RTL, PWA, CMS, Stripe/Vipps | Sole dev & co-owner<br>Next.js · TypeScript · PostgreSQL (RLS) · Docker |
 | <a href="https://mypenger.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/penger-logo-dark.svg"><img src="./assets/penger-logo-light.svg" alt="PENGER" width="72"></picture></a> | **[PENGER](https://mypenger.com)**<br>Store and learning hub for a crypto wallet backup: Stripe/Monobank, Solana checks, CRM sync | Sole dev & owner<br>Node.js · Express · SQLite/PostgreSQL · WebGL |
 | <a href="https://ukelogg.no"><img src="./assets/ukelogg-logo.svg" alt="Ukelogg" width="32"></a> | **[Ukelogg](https://ukelogg.no)**<br>Placement logbook for apprentices: offline sync, Feide/OIDC, PDF/Word exports | Full-stack dev<br>Node.js (zero deps) · SQLite · PWA · Docker |
+| <a href="https://141recruiting.com"><img src="https://141recruiting.com/media/shield-800.webp" alt="141 Recruiting" width="32"></a> | **[141 Recruiting](https://141recruiting.com)**<br>Application intake for Ukraine's 141st Brigade: UI/UX, role-matching questionnaire, 3 languages (UK/EN/ES) | Full-stack dev & UI/UX<br>Application API · encrypted contact storage |
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
