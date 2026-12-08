@@ -10,6 +10,7 @@ IT student (Vg2, Kirkeparken vgs) building and running four production products 
 | <a href="https://mypenger.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/penger-logo-dark.svg"><img src="./assets/penger-logo-light.svg" alt="PENGER" width="72"></picture></a> | **[PENGER](https://mypenger.com)**<br>Store and learning hub for a crypto wallet backup: Stripe/Monobank, Solana checks, CRM sync | Sole dev & owner<br>Node.js · Express · SQLite/PostgreSQL · WebGL |
 | <a href="https://ukelogg.no"><img src="./assets/ukelogg-logo.svg" alt="Ukelogg" width="32"></a> | **[Ukelogg](https://ukelogg.no)**<br>Placement logbook for apprentices: offline sync, Feide/OIDC, PDF/Word exports | Full-stack dev<br>Node.js (zero deps) · SQLite · PWA · Docker |
 | <a href="https://141recruiting.com"><img src="https://141recruiting.com/media/shield-800.webp" alt="141 Recruiting" width="32"></a> | **[141 Recruiting](https://141recruiting.com)**<br>Application intake for Ukraine's 141st Brigade: UI/UX, role-matching questionnaire, 3 languages (UK/EN/ES) | Full-stack dev & UI/UX<br>Application API · encrypted contact storage |
+| <a href="https://telegram-bot-ui.hlixli.com"><img src="./assets/telegram-bot-ui-logo.png" alt="Telegram Bot UI" width="32"></a> | **[Telegram Bot UI](https://telegram-bot-ui.hlixli.com)**<br>Open-source Agent Skill for designing Telegram bot interfaces, with the bot-ui Studio for editing screens and simulating conversations: menus, keyboards, streaming AI replies with Stop, HTML widgets, offline Bot API reference | Creator & maintainer<br>Claude Code · Telegram Bot API · Python · React · TypeScript |
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
@@ -22,4 +23,4 @@ IT student (Vg2, Kirkeparken vgs) building and running four production products 
 
 Also: CI/CD, automated & accessibility testing, AI agents/MCP, and a Raspberry Pi 5 homelab with monitoring and backups.
 
-**Side projects:** [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) · [Atlas Travel Editor](https://github.com/hlibsuslov/atlas-travel-editor) · [Round QR Studio](https://github.com/hlibsuslov/round-qr-studio)
+**Side projects:** [Atlas Travel Editor](https://github.com/hlibsuslov/atlas-travel-editor) · [Round QR Studio](https://github.com/hlibsuslov/round-qr-studio)
